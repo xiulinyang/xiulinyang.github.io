@@ -33,6 +33,8 @@ When I'm not in front of the screen, you can find me bouldering/wall-climbing, r
 # 📰 News
 
 <div class="news-scroll" markdown="1">
+- **12-2026** New paper on temporal coordination by humans, LLMs, CUAs is accepted to ICLR 2027! 🎉
+
 - **11-2026** Gave a talk on crosslinguistic comparison and multilingual fairness at CompLing Lab, University of Florida 🗣️
 
 - **08-2026** New paper on crosslingual LM evaluation is accepted to EMNLP 2026! 🎉 
