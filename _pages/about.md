@@ -28,7 +28,11 @@ I am broadly interested in how language is learned and generalized by humans and
 
 I approach these questions through work on multilingual/monolingual/crosslingual language learning, tokenization, targeted evaluation, interpretability, and cognitively inspired NLP.
 
-When I'm not in front of the screen, you can find me bouldering/wall-climbing, reading (I'm a big fan of science fictions!), or swimming. 
+<div style="border-left: 4px solid #5b8fb9; background: rgba(91, 143, 185, 0.1); border-radius: 4px; padding: 0.8em 1.1em; margin: 1.2em 0;">
+💬 <strong>Get in touch!</strong> If you have questions, ideas, or suggestions about any of my papers, I'd love to hear from you. And if your research interests align with mine, please feel free to reach out about collaborating!
+</div>
+
+When I'm not in front of the screen, you can find me bouldering/wall-climbing, reading (I'm a big fan of science fiction!), or swimming. 
 
 # 📰 News
 
